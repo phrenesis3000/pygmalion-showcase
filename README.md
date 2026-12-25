@@ -30,9 +30,10 @@ where the standard toolbox is weakest:
   atomic-orbital configuration fingerprints (sign-pattern LCAO occupations +
   an exact target 1-RDM). State identity is fixed by the declaration, never
   by energy ordering, and survives geometry changes.
-- **Hamiltonian**: the exact two-component **X2C** decoupling of the Dirac
-  Hamiltonian (scalar + spin–orbit on the same footing), evaluated pointwise —
-  no integrals, no empirical parameters, no external basis sets.
+- **Hamiltonian**: a relativistic two-component Hamiltonian (scalar +
+  spin–orbit on the same footing), evaluated pointwise — no integrals, no
+  empirical parameters, no external basis sets. The F-atom network below was
+  trained with ZORA (the zeroth-order regular approximation).
 - **Training**: states are trained jointly by minimising the **D-LSE
   residual** — the leakage of the target subspace under the exact Hamiltonian —
   with KFAC natural gradients. The subspace is then diagonalised (generalised
